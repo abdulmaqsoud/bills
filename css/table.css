@@ -1,0 +1,86 @@
+ul li a:hover , .active , .box:hover,td:hover{
+    background-color:#ffffff55 ;
+}
+
+
+
+
+
+
+
+
+
+.content{
+    width: 100%;
+    margin: 10px;
+    
+}
+.title-info{
+    background-color: #0481ff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+.data-info{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+
+}
+.box{
+    background-color: #123;
+    height: 150px;
+    flex-basis: 150px;
+    flex-grow: 1;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.box i{
+    font-size:40px ;
+}
+.data{
+    text-align: center;
+}
+.data span{
+    font-size: 36px;
+}
+table{
+    width: 100%;
+    text-align: center;
+    border-spacing: 10px;
+}
+ table thead{
+    background-color:  #0481ff;
+  
+}
+td, th{
+    background-color: #123;
+    padding: 10px 0;
+    border-radius: 10px;
+    
+}
+th{
+    background-color:  #0481ff;
+   
+}
+.price,.count{
+    padding: 5px ;
+    border-radius: 8px;
+
+}
+.count{
+    background-color: #0481ff;
+    color: black;
+
+}
+.price{
+background-color: green;
+}
+

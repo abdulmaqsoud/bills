@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    color:white;
+
+}
+
+.content p,span{
+    color: white !important;
+}
+
+
+body{
+    background-color: #001;
+    display: flex;
+}
+.proile{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-shrink: 0;
+    
+}
+.menu{
+    position: fixed;
+    background-color: #123;
+    width: 60px;
+    height: 100vh;
+    padding: 20px;
+    overflow: hidden;
+    transition: all 0.5s linear;
+}
+.menu ul{
+    list-style: none;
+    height:95% ;
+    position: relative;
+}
+.menu ul li a{
+    display: block;
+    text-decoration: none;
+    transition: all 0.5s linear;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius:10px ;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+ .log-out{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+.log-out a{
+    background-color:#a00 ;
+}
+ul li a i{
+    font-size: 30px;
+}
+
+.img-box img{
+    width: 50px;
+    height: 50px;
+    border: 2px solid white;
+    border-radius: 50%;
+     
+}
+ .proile h2{
+    font-size: 15px;
+ }
+.menu:hover{
+    width: 260px;
+}

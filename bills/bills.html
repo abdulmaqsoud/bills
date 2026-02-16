@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo+Play:wght@200..1000&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="../css/dashboard.css" />
+    <link rel="stylesheet" href="../css/table.css">
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="../css/bill.css">
+</head>
+<body>
+    <div class="menu">
+      <ul>
+        <li class="proile">
+          <div class="img-box">
+            <img src="1761928358452.jpg" alt="meta" />
+          </div>
+          <h2>AbdulmaQsoud</h2>
+        </li>
+        <li>
+          <a class="link" href="../index.html">
+            <i class="fas fa-home"></i>
+            <p>dashboard</p>
+          </a>
+        </li>
+        <li>
+          <a class="link" href="clinents.html">
+            <i class="fas fa-user-group"></i>
+            <p>clients</p>
+          </a>
+        </li>
+        <li>
+          <a class="link" href="bills.html">
+            <i class="fas fa-table"></i>
+            <p>Create Bills</p>
+          </a>
+        </li>
+        <li>
+          <a class="link" href="charts.html">
+            <i class="fas fa-chart-pie"></i>
+            <p>charts</p>
+          </a>
+        </li>
+        <li>
+          <a class="link" href="posts.html">
+            <i class="fas fa-pen"></i>
+            <p>posts</p>
+          </a>
+        </li>
+        <li>
+          <a class="link" href="faborite.html">
+            <i class="fas fa-star"></i>
+            <p>faborite</p>
+          </a>
+        </li>
+        <li>
+          <a class="link" href="settings.html">
+            <i class="fas fa-cog"></i>
+            <p>settings</p>
+          </a>
+        </li>
+        <li class="log-out">
+          <a href="">
+            <i class="fas fa-sign-out"></i>
+            <p>Log Out</p>
+          </a>
+        </li>
+      </ul>
+    </div>
+  <main>
+    <form  lang="ar">
+      
+     <div class="input input-name">
+       <label for="Customer">Customer Name:</label>
+       <input   placeholder="Enter customer name" type="text" id="Customer" name="customer" required>
+     </div>
+      <div class="input input-phone">
+        <label for="Phone">Phone Number:</label>
+        <input placeholder="Enter phone number" type="tel" id="Phone" name="phone" required>
+     </div>
+      <div class="input input-product">
+        <label for="Product">Product Name:</label>
+        <input placeholder="Enter product name" type="text" id="Product" name="product" required>
+     </div>
+      <div class="input input-price">
+        <label for="Price">Price:</label>
+        <input placeholder="Enter price" type="number" id="Price" name="price" required>
+     </div>
+     <div class="buttons">
+      <button class="add-item">Add Item</button>
+      <button class="clear">clear</button>
+
+
+     </div>
+     
+     <div class="create-Bills">
+       <button id="create">Create Bills</button>
+     </div>
+
+    </form>
+
+
+
+    <div  lang="ar" dir="rtl" id="bills-prodicts">
+
+    </div>
+<div class="parent-print">
+  
+      <button onclick="window.print()" id="print" class="print">Print</button>
+  
+  
+</div>
+
+
+  </main>
+
+
+
+
+
+
+
+
+
+  <script src="../js/bill.js"></script>
+  <script src="../js/active.js"></script>
+</body>
+</html>

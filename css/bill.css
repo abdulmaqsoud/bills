@@ -1,0 +1,244 @@
+.menu p{
+    color: white !important;
+}
+#total-amount{
+    color: black !important;
+}
+
+
+
+
+.fontstyle{
+    
+
+  font-family: "Cairo Play", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0;
+
+
+
+}
+
+
+
+main{
+    width: 100%;
+
+    display: flex;
+ align-items: center;
+ margin-top: 10px;
+    flex-direction: column;
+    gap: 20px;
+    padding-bottom: 60px;
+}
+
+
+.create-Bills{
+    width: 100%;
+    margin: 30px auto;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+
+
+#create{
+    background-color: #0482ffb4;
+    display: block !important;
+    padding: 10px 20px;
+    font-weight: 600;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    border-radius: 6px;
+    opacity: 0.8;
+    
+}
+#create:hover{
+    background-color: #0481ff;
+
+    border-radius: 10px;
+    opacity: 1;
+}
+
+form{
+    border: 2px solid #0481ff;
+    width: 60%;
+    height: fit-content;
+}
+form .input{
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: relative;
+}
+div input{
+    text-align: center;
+    font-family: sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 16px;
+    background-color: transparent;
+    border-bottom: 1px solid #0481ff;
+    outline: none;
+   
+}
+div input:focus{
+ border: 3px solid #0481ff;  
+}
+
+form .buttons{
+    margin: 40px ;
+    display: flex;
+    justify-content: space-between;
+
+    }
+    .buttons button{
+        padding: 10px 20px;
+        font-weight: 600;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        cursor: pointer;
+        border-radius: 6px;
+        border: none;
+        background-color: #0481ff;
+        color: white;
+        opacity: 0.8;
+    }
+    .buttons button:hover, .print:hover{
+        background-color: #0481ffb4;
+        border-radius: 10px;
+        opacity: 1;
+    }
+    .clear{
+        background-color: red !important;
+    }
+
+
+
+
+/* Bills style */
+
+
+
+        #bills-prodicts{
+            margin-bottom: 80px;
+            display: none;
+            border: 2px solid red;
+            width: 60%;
+            margin:60px auto;
+            padding: 30px;
+            border: 1px solid #eee;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+            font-size: 16px;
+            line-height: 24px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #555 !important;
+            background-color: white;
+            border-radius: 10px;
+        
+        }
+         #bills-prodicts h2,p{
+            color: black;
+         }
+
+         .head{
+            width: 80%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+         }
+         .head h2{
+            font-size: 40px;
+            
+         }
+         .clients-info{
+            margin: 30px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+         }
+         
+.info-price{
+    margin-top: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #555;
+    padding: 10px;
+}
+.Item{
+    margin: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.total-price{
+   border-top: 3px solid black;
+  width: 40%;
+    margin-right: auto;
+    text-align: center;
+    
+     
+}
+.total-price h3,span{
+    color: black;
+    font-size: 20px;
+    font-weight: 700;
+    text-align: right;
+    margin-top: 10px;
+}
+@media print{
+    form{
+        display: none;
+    }
+    .menu{
+        display: none;
+    }
+    #print{
+     visibility: hidden;
+
+
+    }
+
+}
+
+
+.menu:hover + main{
+  margin-left: 80px;
+  transition: all 0.5s;
+}
+.parent-print{
+        width: 300px;
+        height: 50px;
+        text-align: center;
+        margin: 10px 0 10px 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+}
+.print{
+        display: none;
+        padding: 10px 20px;
+        font-weight: 600;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        cursor: pointer;
+        border-radius: 6px;
+        border: none;
+        background-color: #0481ff;
+        color: white;
+        opacity: 0.8;
+      
+}
+
+
